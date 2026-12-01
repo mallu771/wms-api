@@ -15,7 +15,7 @@ git init -b main
 git add .
 git status          # confirm no .env, database, node_modules or .venv is listed
 git commit -m "Warehouse management system"
-git remote add origin https://github.com/mallu771/wms-api.git or git remote add origin https://github.com/mallu771/wms-ui.git
+git remote add origin https://github.com/mallu771/wms-api.git 
 git push -u origin main
 ```
 
