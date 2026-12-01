@@ -25,11 +25,14 @@ if not SECRET_KEY:
     # Local only. Auth tokens are random and stored hashed, so they do not depend on this key.
     SECRET_KEY = secrets.token_urlsafe(48)
 
-ALLOWED_HOSTS = env_list(
-    "ALLOWED_HOSTS",
-    default="wms-api.onrender.com,localhost,127.0.0.1"
-)
-
+ALLOWED_HOSTS = [
+    "wms-api.onrender.com",
+    "localhost",
+    "127.0.0.1",
+]
+CSRF_TRUSTED_ORIGINS = [
+    "https://wms-api.onrender.com",
+]
 INSTALLED_APPS = [
     "django.contrib.auth",
     "django.contrib.contenttypes",
